@@ -1,7 +1,6 @@
 from typing import Optional
 
 from langchain.chat_models import init_chat_model
-from langchain_openai import OpenAIEmbeddings
 from langchain_community.embeddings import DashScopeEmbeddings
 import os
 # 加载环境变量
