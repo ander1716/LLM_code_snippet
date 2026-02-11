@@ -19,6 +19,8 @@
 ```
 
 # List
-[最基础的rag示例](https://github.com/ander1716/LLM_code_snippet/blob/main/rag/rag-simple-example.py)
-[rag优化——摘要索引](https://github.com/ander1716/LLM_code_snippet/blob/main/rag/rag-summary-index.py)
-[rag优化——父子索引](https://github.com/ander1716/LLM_code_snippet/blob/main/rag/parent-child-index.py)
+[最基础的rag示例](https://github.com/ander1716/LLM_code_snippet/blob/main/rag/rag-simple-example.py)  
+[rag优化——摘要索引](https://github.com/ander1716/LLM_code_snippet/blob/main/rag/rag-summary-index.py)  
+[rag优化——父子索引](https://github.com/ander1716/LLM_code_snippet/blob/main/rag/parent-child-index.py)  
+[rag优化——假设性问题索引](https://github.com/ander1716/LLM_code_snippet/blob/main/rag/hypothesis-question.py)  
+[rag优化——元数据索引](https://github.com/ander1716/LLM_code_snippet/blob/main/rag/metadata-index.py)  
